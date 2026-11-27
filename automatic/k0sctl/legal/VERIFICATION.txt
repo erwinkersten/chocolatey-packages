@@ -6,7 +6,7 @@ Package can be verified like this:
 
 1. Go to: 
 
-   url:'https://github.com/k0sproject/k0sctl/releases/download/v0.33.1/k0sctl-win-amd64.exe'
+   url:'https://github.com/k0sproject/k0sctl/releases/download/v0.34.0/k0sctl-win-amd64.exe'
 
    to download the executable.
 
@@ -15,7 +15,7 @@ Package can be verified like this:
   - Use chocolatey utility 'checksum.exe'
 
     checksumType:'sha256'
-    checksum:'3C9DC070A8AB4080F497785826C4F7459FD5430FA9F57F6EC2C4E19D3E536B2E'
+    checksum:'AD381839A21A2018CAE7F2CDDFDC40A06CFF4E82028DDBC878E0769DDC9FEE63'
 
 File 'license.txt' is obtained from: 
   https://github.com/k0sproject/k0sctl/blob/main/LICENSE
