@@ -6,7 +6,7 @@ Package can be verified like this:
 
 1. Go to: 
 
-   url:'https://github.com/k0sproject/k0s/releases/download/v1.37.2+k0s.0/k0s-v1.37.2+k0s.0-amd64.exe'
+   url:'https://github.com/k0sproject/k0s/releases/download/v1.37.3+k0s.0/k0s-v1.37.3+k0s.0-amd64.exe'
 
    to download the executable.
 
@@ -15,7 +15,7 @@ Package can be verified like this:
   - Use chocolatey utility 'checksum.exe'
 
     checksumType:'sha256'
-    checksum:'D120A770CF299696317579AC6AB36F0B687B3B5B797CBF13AF86B34DDB621F79'
+    checksum:'158EE07203BE584D93AF2ED45E856B4ED5F51376548037E6FE20200248022D8A'
 
 File 'license.txt' is obtained from: 
    https://raw.githubusercontent.com/k0sproject/k0s/main/LICENSE
