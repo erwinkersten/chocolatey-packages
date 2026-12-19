@@ -6,7 +6,7 @@ Package can be verified like this:
 
 1. Go to: 
 
-   url:'https://github.com/alexellis/arkade/releases/download/0.12.2/arkade.exe'
+   url:'https://github.com/alexellis/arkade/releases/download/0.12.3/arkade.exe'
 
    to download the executable.
 
@@ -15,7 +15,7 @@ Package can be verified like this:
   - Use chocolatey utility 'checksum.exe'
 
     checksumType:'sha256'
-    checksum:'A19E3AE0EFB5A812C04B4B97313F32534978F86721D6E1F6B527140E4408EAB0'
+    checksum:'AC1D6EA5708D0C3E29E8ACC645933E97E75F2F8876711FF288DF589AD0EF2EB4'
 
 File 'license.txt' is obtained from: 
    https://github.com/alexellis/arkade/blob/master/LICENSE
